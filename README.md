@@ -1,29 +1,44 @@
-<div align="center">
+<h1 align="center">Hi, I'm grizzly 🐻</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=GRIZZLY+%F0%9F%90%BB;Learning+Web+Dev+%7C+HTML%2C+CSS%2C+JS+%26+PHP;Consistency+over+hype.+One+commit+at+a+time." alt="GRIZZLY Typing Header" />
+<p align="center">
+  <b>Full Stack Learner</b> · English Studies Student · Morocco 🇲🇦
+</p>
 
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f8b8d,100:0d1117&height=180&section=header&text=grizzly&fontSize=60&fontColor=ffffff" />
+</p>
 
-### About
-- 🎓 English Studies student
-- 💻 Practicing front-end & back-end fundamentals in **VS Code**
-- 🌱 Building small projects with **HTML, CSS, JavaScript & PHP**
+## About Me
 
-### Tech Stack
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+I'm **grizzly**, from Morocco 🇲🇦. I'm an English studies student, and I'm
+learning to code to become a full stack developer.
 
-### Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=poco-pk&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="poco-pk stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poco-pk&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="poco-pk top langs" />
-</div>
+- 📚 **Learning now:** HTML, CSS, JavaScript, PHP and Python
+- 🚀 **Building:** small projects to practice (games, pages, ...)
+- 🎯 **Goal:** become a full stack developer
+- 🌍 **Bonus:** I study English, so I'm comfortable working in English
+- 💬 Any questions? Feel free to reach out!
 
-###
-<picture>
-  <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=E5E7EB&center=true&vCenter=true&width=600&lines=GRIZZLY+%7C+Web+Dev;HTML+%E2%80%A2+CSS+%E2%80%A2+JS+%E2%80%A2+PHP" alt="Typing SVG" />
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+## Languages and activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=grizzly&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=grizzly&show_icons=true&theme=tokyonight" />
+</p>
+
+## Contacts
+
+<p align="center">
+  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-0f8b8d?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0f8b8d?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
