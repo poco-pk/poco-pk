@@ -39,8 +39,7 @@ learning to code to become a full stack developer.
 ## Contacts
 
 <p align="center">
-  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-0f8b8d?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0f8b8d?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/yosf_kf.1"><img src="https://img.shields.io/badge/Instagram-0f8b8d?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 <p align="center">
