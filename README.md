@@ -22,9 +22,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poco-pk&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="poco-pk top langs" />
 </div>
 
-### Contribution Snake
+###
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poco-pk/poco-pk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/poco-pk/poco-pk/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/poco-pk/poco-pk/output/github-contribution-grid-snake.svg" />
-</picture>
+  <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=E5E7EB&center=true&vCenter=true&width=600&lines=GRIZZLY+%7C+Web+Dev;HTML+%E2%80%A2+CSS+%E2%80%A2+JS+%E2%80%A2+PHP" alt="Typing SVG" />
+</p>
